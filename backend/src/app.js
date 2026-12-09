@@ -4,6 +4,7 @@ import ratesRouter from './routes/rates.js';
 
 const app = express();
 
+
 // Turns a JSON request body into a JavaScript object on `req.body`.
 app.use(express.json());
 
