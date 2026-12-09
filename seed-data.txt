@@ -1,0 +1,57 @@
+FLYING THROUGH CLAUDES - SEED DATA (50 flights)
+Source: backend/src/externalFlights.js
+Prices are in euros per traveller. Times are HH:MM (time zones ignored). Dates are YYYY-MM-DD.
+The id field is left out: ids are random and change every time the backend starts.
+
+#   Airline         From       To          Depart date  Return date  Depart  Arrive  Minutes  Cabin            Price (EUR)  Seats
+--  --------------  ---------  ----------  -----------  -----------  ------  ------  -------  ---------------  -----------  -----
+1   Skyways         London     Paris       2027-01-15   2027-01-20   08:30   10:45   75       economy          89           12
+2   Skyways         London     Paris       2027-01-15   (one-way)    17:10   19:20   70       premium_economy  149          6
+3   Atlantic Air    New York   Chicago     2027-02-03   2027-02-10   07:00   08:55   115      business         420          4
+4   Atlantic Air    New York   Chicago     2027-02-03   2027-02-10   13:40   15:30   110      first            890          2
+5   Pacific Wings   Tokyo      Osaka       2027-03-12   (one-way)    09:15   10:20   65       economy          75           30
+6   Euro Jet        London     Amsterdam   2027-01-18   2027-01-22   06:45   08:00   75       economy          64           25
+7   Euro Jet        London     Amsterdam   2027-01-18   (one-way)    12:30   13:45   75       premium_economy  118          9
+8   Skyways         London     Madrid      2027-01-20   2027-01-27   09:00   11:25   145      economy          112          18
+9   Skyways         London     Madrid      2027-01-20   2027-01-27   15:20   17:50   150      business         389          5
+10  Iberia Link     Madrid     Lisbon      2027-01-22   (one-way)    07:30   08:35   65       economy          58           40
+11  Iberia Link     Madrid     Lisbon      2027-01-22   2027-01-29   18:10   19:15   65       premium_economy  97           11
+12  Alpine Airways  Paris      Rome        2027-01-25   2027-02-01   10:15   12:15   120      economy          94           22
+13  Alpine Airways  Paris      Rome        2027-01-25   2027-02-01   16:40   18:45   125      business         340          6
+14  Alpine Airways  Paris      Rome        2027-01-25   (one-way)    20:05   22:10   125      first            720          2
+15  Nordic Air      Amsterdam  Copenhagen  2027-01-28   2027-02-02   08:00   09:25   85       economy          79           27
+16  Nordic Air      Amsterdam  Copenhagen  2027-01-28   (one-way)    14:15   15:40   85       premium_economy  131          8
+17  Celtic Air      Dublin     London      2027-02-01   2027-02-05   06:30   07:45   75       economy          49           35
+18  Celtic Air      Dublin     London      2027-02-01   2027-02-05   11:00   12:15   75       economy          55           3
+19  Celtic Air      Dublin     Paris       2027-02-02   2027-02-09   09:45   12:20   155      economy          101          16
+20  Celtic Air      Dublin     Paris       2027-02-02   (one-way)    17:30   20:05   155      premium_economy  164          7
+21  Euro Jet        Berlin     Vienna      2027-02-04   2027-02-08   07:10   08:30   80       economy          69           30
+22  Euro Jet        Berlin     Vienna      2027-02-04   (one-way)    13:25   14:50   85       business         255          4
+23  Alpine Airways  Zurich     Prague      2027-02-06   2027-02-10   10:00   11:25   85       economy          88           21
+24  Alpine Airways  Zurich     Prague      2027-02-06   2027-02-10   19:00   20:25   85       premium_economy  142          0
+25  Aegean Sun      Rome       Athens      2027-02-08   2027-02-15   08:20   11:05   165      economy          117          24
+26  Aegean Sun      Rome       Athens      2027-02-08   (one-way)    14:50   17:35   165      business         410          6
+27  Aegean Sun      Rome       Athens      2027-02-08   2027-02-15   21:10   23:55   165      first            860          2
+28  Iberia Link     Barcelona  Milan       2027-02-10   2027-02-14   07:55   09:40   105      economy          83           28
+29  Iberia Link     Barcelona  Milan       2027-02-10   (one-way)    16:05   17:50   105      premium_economy  139          10
+30  Skyways         London     Paris       2027-02-12   2027-02-16   07:00   08:15   75       economy          79           20
+31  Skyways         London     Paris       2027-02-12   2027-02-16   18:30   19:45   75       business         310          5
+32  Atlantic Air    London     New York    2027-02-14   2027-02-21   10:30   18:30   480      economy          389          33
+33  Atlantic Air    London     New York    2027-02-14   2027-02-21   13:15   21:10   475      premium_economy  640          12
+34  Atlantic Air    London     New York    2027-02-14   (one-way)    09:00   17:10   490      business         2150         6
+35  Atlantic Air    London     New York    2027-02-14   2027-02-21   11:40   19:45   485      first            4390         2
+36  Atlantic Air    New York   Chicago     2027-02-03   2027-02-10   18:20   20:20   120      economy          139          26
+37  Atlantic Air    New York   Chicago     2027-02-05   (one-way)    09:00   10:55   115      premium_economy  249          9
+38  Pacific Wings   Tokyo      Osaka       2027-03-12   2027-03-15   18:40   19:45   65       economy          82           22
+39  Pacific Wings   Tokyo      Osaka       2027-03-14   (one-way)    08:05   09:15   70       business         190          7
+40  Pacific Wings   Tokyo      Osaka       2027-03-14   2027-03-20   12:00   13:05   65       first            340          3
+41  Gulf Crown      Paris      Dubai       2027-03-01   2027-03-10   09:30   16:10   400      economy          489          31
+42  Gulf Crown      Paris      Dubai       2027-03-01   2027-03-10   11:15   18:00   405      premium_economy  790          10
+43  Gulf Crown      Paris      Dubai       2027-03-01   (one-way)    08:00   14:35   395      business         2480         5
+44  Gulf Crown      Paris      Dubai       2027-03-01   2027-03-10   10:20   17:00   400      first            4950         2
+45  Gulf Crown      Dubai      Singapore   2027-03-18   2027-03-28   08:30   15:50   440      economy          512          29
+46  Gulf Crown      Dubai      Singapore   2027-03-18   (one-way)    10:10   17:25   435      business         2290         4
+47  Skyways         London     Paris       2027-03-20   2027-03-24   12:10   13:25   75       economy          92           14
+48  Euro Jet        London     Amsterdam   2027-03-22   2027-03-25   17:05   18:20   75       economy          71           1
+49  Celtic Air      Dublin     London      2027-03-26   (one-way)    19:20   20:35   75       premium_economy  112          8
+50  Iberia Link     Lisbon     Dublin      2027-04-02   2027-04-09   11:30   14:25   175      economy          133          19
