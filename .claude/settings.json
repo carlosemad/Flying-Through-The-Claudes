@@ -7,13 +7,13 @@
           {
             "type": "command",
             "command": "node",
-            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/dependency-guard.mjs"],
+            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/scripts/dependency-guard.mjs"],
             "timeout": 10
           },
           {
             "type": "command",
             "command": "node",
-            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/danger-guard.mjs"],
+            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/scripts/danger-guard.mjs"],
             "timeout": 10
           }
         ]
@@ -37,7 +37,7 @@
           {
             "type": "command",
             "command": "node",
-            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/test-on-edit.mjs"],
+            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/scripts/test-on-edit.mjs"],
             "timeout": 120,
             "statusMessage": "Running backend tests..."
           }
@@ -50,7 +50,7 @@
           {
             "type": "command",
             "command": "node",
-            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/stop-tests.mjs"],
+            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/scripts/stop-tests.mjs"],
             "timeout": 120,
             "statusMessage": "Running backend tests..."
           }
@@ -64,7 +64,7 @@
           {
             "type": "command",
             "command": "node",
-            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/notify.mjs"],
+            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/scripts/notify.mjs"],
             "timeout": 10
           }
         ]
