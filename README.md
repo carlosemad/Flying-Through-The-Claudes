@@ -276,3 +276,7 @@ npm run build
 - `frontend/CLAUDE.md` defines frontend implementation and workshop conventions.
 - All API errors use the shape `{ "error": "Human-readable message" }`.
 - The project is intended for learning and small workshops, not as production flight-booking software.
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 Carlos Habib.
