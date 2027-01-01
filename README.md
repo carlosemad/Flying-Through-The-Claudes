@@ -268,6 +268,29 @@ npm run build
 
 `npm run lint` runs Oxlint. `npm run build` creates a production build and catches many compilation errors.
 
+## Claude Code guardrails
+
+This app was built with Claude Code. The repository includes the hooks and agents that kept the AI's work in check. The hooks are registered in `.claude/settings.json`.
+
+### Hooks
+
+| Script in `.claude/hooks/scripts/` | When it runs | What it does |
+|---|---|---|
+| `danger-guard.mjs` | Before a shell command | Blocks commands that destroy work, such as a forced recursive delete |
+| `dependency-guard.mjs` | Before a shell command | Stops Claude from adding npm, pnpm or yarn packages by itself |
+| `protect-test-writer.mjs` | Before an edit or shell command | Keeps the `test-writer` agent's instructions read-only |
+| `test-on-edit.mjs` | After a backend `.js` file is edited | Runs the backend tests and reports failures to Claude |
+| `stop-tests.mjs` | When Claude is about to finish | Runs the backend tests and sends Claude back to work if any fail |
+| `notify.mjs` | When Claude needs input | Plays a sound or shows a notification |
+
+### Agents
+
+| Agent in `.claude/agents/` | What it does |
+|---|---|
+| `code-reviewer` | Reviews changes against the project's rules and only reports |
+| `contract-checker` | Checks that the documented endpoints, backend routes and frontend API functions agree |
+| `test-writer` | Writes extra backend tests for edge cases and invalid input, then runs them |
+
 ## Development notes
 
 - `frontend/src/api.js` is the only frontend module that calls the backend.
